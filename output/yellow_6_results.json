@@ -1,0 +1,68 @@
+{
+  "image_name": "yellow_6",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "yellow",
+      "color_confidence": 0.9997431726735725,
+      "bbox": [
+        406,
+        135,
+        528,
+        257
+      ],
+      "center": [
+        467,
+        196
+      ],
+      "radius_pixels": 61,
+      "depth_mm": 217.12031260720784,
+      "depth_uncertainty_mm": 16.195039710865505,
+      "position_3d": [
+        60.16679965546094,
+        -18.056526007775847,
+        217.12031260720784
+      ],
+      "position_3d_sigma": [
+        5.101798384970417,
+        1.9624026216349537,
+        16.195039710865505
+      ],
+      "detection_confidence": 0.03691358378629218
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

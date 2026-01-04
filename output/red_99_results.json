@@ -1,0 +1,68 @@
+{
+  "image_name": "red_99",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "red",
+      "color_confidence": 1.0,
+      "bbox": [
+        358,
+        172,
+        478,
+        292
+      ],
+      "center": [
+        418,
+        232
+      ],
+      "radius_pixels": 60,
+      "depth_mm": 220.7389844839946,
+      "depth_uncertainty_mm": 16.5554238362996,
+      "position_3d": [
+        40.779719766479076,
+        -3.3377214741646264,
+        220.7389844839946
+      ],
+      "position_3d_sigma": [
+        3.6826583666667334,
+        0.8761518869682146,
+        16.5554238362996
+      ],
+      "detection_confidence": 0.09979243175551405
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

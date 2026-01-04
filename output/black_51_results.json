@@ -1,0 +1,68 @@
+{
+  "image_name": "black_51",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "other",
+      "color_confidence": 0.15218763657553538,
+      "bbox": [
+        346,
+        185,
+        508,
+        347
+      ],
+      "center": [
+        427,
+        266
+      ],
+      "radius_pixels": 81,
+      "depth_mm": 163.51035887703304,
+      "depth_uncertainty_mm": 11.203487552685598,
+      "position_3d": [
+        32.981330423380655,
+        8.035255400766694,
+        163.51035887703304
+      ],
+      "position_3d_sigma": [
+        2.7221869987729725,
+        1.0141362229457678,
+        11.203487552685598
+      ],
+      "detection_confidence": 0.06480462343584029
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

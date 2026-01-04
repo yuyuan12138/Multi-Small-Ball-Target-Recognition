@@ -1,0 +1,170 @@
+============================================================
+COMPREHENSIVE TEST SUITE
+Multi-Small-Ball Localization System
+============================================================
+
+============================================================
+UNIT TESTS: Camera Calibration
+============================================================
+  ✓ PASS: Intrinsic matrix for VGA (640x480)
+  ✗ FAIL: Intrinsic matrix for HD
+    Reason: fx/fy ratio should be ~1, got 1.336843845998368
+  ✗ FAIL: Intrinsic matrix for Full HD
+    Reason: fx/fy ratio should be ~1, got 1.3368438459983683
+  ✗ FAIL: Intrinsic matrix for VGA tall
+    Reason: fx/fy ratio should be ~1, got 1.336843845998368
+  ✓ PASS: FoV calculation (H: 62.2°, V: 48.8°)
+
+============================================================
+UNIT TESTS: Ball Detection
+============================================================
+  ✗ FAIL: Detector initialization
+    Reason: Detector should have config attribute
+  ✓ PASS: Detect red balls: found 1
+  ✓ PASS: Detect blue balls: found 1
+  ✓ PASS: Detect yellow balls: found 1
+  ✓ PASS: Detect black balls: found 1
+
+============================================================
+UNIT TESTS: Color Classification
+============================================================
+  ✓ PASS: Classifier initialization
+  ✗ FAIL: Classify red
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ✗ FAIL: Classify blue
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ✗ FAIL: Classify yellow
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ✗ FAIL: Classify black
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+
+============================================================
+UNIT TESTS: Spatial Localization
+============================================================
+  ✓ PASS: Localizer initialization
+  ✗ FAIL: Depth estimation for Close ball
+    Reason: 'SpatialLocalizer' object has no attribute 'compute_position_3d'
+  ✗ FAIL: Depth estimation for Medium ball
+    Reason: 'SpatialLocalizer' object has no attribute 'compute_position_3d'
+  ✗ FAIL: Depth estimation for Far ball
+    Reason: 'SpatialLocalizer' object has no attribute 'compute_position_3d'
+  ✗ FAIL: Off-center ball calculation
+    Reason: 'SpatialLocalizer' object has no attribute 'compute_position_3d'
+
+============================================================
+INTEGRATION TESTS: End-to-End Pipeline
+============================================================
+  ✗ FAIL: Pipeline for /home/yuyuan/lx/images/red_10.jpg
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ✗ FAIL: Pipeline for /home/yuyuan/lx/images/blue_10.jpg
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ✗ FAIL: Pipeline for /home/yuyuan/lx/images/mix_10.jpg
+    Reason: 'ColorClassifier' object has no attribute 'classify_ball_color'
+
+============================================================
+ACCURACY VALIDATION: Ground Truth Comparison
+============================================================
+
+  Found 269 label files
+  Testing on subset of 20 files...
+  ⚠ WARNING: Validate black_81
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate black_43
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate black_23
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate black_86
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate yellow_51
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_11
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate yellow_33
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_71
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_38
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_22
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_95
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_99
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_39
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_69
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate yellow_10
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_58
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_10
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate blue_78
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_78
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Validate red_52
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+
+  Detection Performance:
+    Ground Truth: 26 balls
+    Detected: 33 balls
+    Matched: 20 balls
+    Recall: 76.9%
+    Precision: 60.6%
+    F1 Score: 67.8%
+  ✗ FAIL: Detection recall: 76.9%
+    Reason: Below 90% threshold
+  ✗ FAIL: Detection precision: 60.6%
+    Reason: Below 90% threshold
+
+============================================================
+EDGE CASE TESTS
+============================================================
+  ✓ PASS: Empty image handling
+  ✓ PASS: Small image handling
+  ✓ PASS: Invalid image handling (correctly raises error)
+  ⚠ WARNING: Noisy image handling
+    Message: Too many false positives: 59
+
+============================================================
+PERFORMANCE TESTS
+============================================================
+  ⚠ WARNING: Performance test for /home/yuyuan/lx/images/red_10.jpg
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Performance test for /home/yuyuan/lx/images/blue_10.jpg
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+  ⚠ WARNING: Performance test for /home/yuyuan/lx/images/mix_10.jpg
+    Message: 'ColorClassifier' object has no attribute 'classify_ball_color'
+
+============================================================
+TEST SUMMARY
+============================================================
+Total Tests: 28
+Passed: 11
+Failed: 17
+Warnings: 24
+
+Pass Rate: 39.3%
+
+============================================================
+OVERALL RESULT: FAIL ✗
+============================================================
+
+Critical issues found:
+
+  17 test(s) failed:
+    - Intrinsic matrix for HD: fx/fy ratio should be ~1, got 1.336843845998368
+    - Intrinsic matrix for Full HD: fx/fy ratio should be ~1, got 1.3368438459983683
+    - Intrinsic matrix for VGA tall: fx/fy ratio should be ~1, got 1.336843845998368
+    - Detector initialization: Detector should have config attribute
+    - Classify red: 'ColorClassifier' object has no attribute 'classify_ball_color'
+
+  24 warning(s):
+    - Validate black_81: 'ColorClassifier' object has no attribute 'classify_ball_color'
+    - Validate black_43: 'ColorClassifier' object has no attribute 'classify_ball_color'
+    - Validate black_23: 'ColorClassifier' object has no attribute 'classify_ball_color'
+    - Validate black_86: 'ColorClassifier' object has no attribute 'classify_ball_color'
+    - Validate yellow_51: 'ColorClassifier' object has no attribute 'classify_ball_color'

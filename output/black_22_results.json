@@ -1,0 +1,68 @@
+{
+  "image_name": "black_22",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "black",
+      "color_confidence": 0.3540747620153239,
+      "bbox": [
+        210,
+        168,
+        406,
+        364
+      ],
+      "center": [
+        308,
+        266
+      ],
+      "radius_pixels": 98,
+      "depth_mm": 135.1463170310171,
+      "depth_uncertainty_mm": 8.82588192855622,
+      "position_3d": [
+        -3.0572051470080104,
+        6.641384565939817,
+        135.1463170310171
+      ],
+      "position_3d_sigma": [
+        0.5818048570581571,
+        0.8168798755751723,
+        8.82588192855622
+      ],
+      "detection_confidence": 0.11663055887101616
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

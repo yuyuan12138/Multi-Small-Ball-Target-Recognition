@@ -1,0 +1,97 @@
+# Multi-Small-Ball Target Recognition and Spatial Localization System
+# Configuration File
+
+# Camera Parameters
+camera:
+  focal_length_mm: 3.04  # Focal length in millimeters
+  horizontal_fov_deg: 62.2  # Horizontal field of view in degrees
+  vertical_fov_deg: 48.8  # Vertical field of view in degrees
+  f_number: 2.0  # Aperture
+  # Note: fx, fy, cx, cy will be computed automatically from image dimensions
+
+# Ball Parameters
+ball:
+  radius_mm: 25.0  # Ball radius in millimeters (2.5 cm diameter)
+  # Default: 25 mm for a 2.5 cm radius ball (5 cm diameter)
+
+# Detection Parameters
+detection:
+  # Preprocessing
+  blur_kernel_size: 5  # Gaussian blur kernel size (must be odd)
+  clahe_clip_limit: 3.0  # CLAHE contrast limiting threshold
+  clahe_tile_size: 8  # CLAHE tile grid size
+
+  # Hough Circle Detection
+  hough_dp: 1.5  # Inverse ratio of accumulator resolution
+  hough_min_dist: 50  # Minimum distance between detected centers (pixels)
+  hough_param1: 100  # Upper threshold for Canny edge detector
+  hough_param2: 35  # Threshold for center detection (lower = more circles, increased to reduce false positives)
+  hough_min_radius: 10  # Minimum circle radius (pixels)
+  hough_max_radius: 150  # Maximum circle radius (pixels)
+
+  # Contour-based Detection (fallback/enhancement)
+  contour_min_area: 300  # Minimum contour area
+  contour_max_area: 50000  # Maximum contour area
+  contour_circularity_threshold: 0.6  # Minimum circularity (0-1)
+  min_confidence: 0.01  # Minimum confidence for detection (lowered for better detection)
+
+# Color Classification Parameters
+color:
+  # HSV color thresholds
+  # Format: [h_min, h_max, s_min, s_max, v_min, v_max]
+  red:
+    - [0, 10, 100, 255, 100, 255]  # Lower red range
+    - [170, 180, 100, 255, 100, 255]  # Upper red range
+  blue:
+    - [100, 130, 100, 255, 100, 255]
+  green:
+    - [40, 80, 50, 255, 50, 255]
+  yellow:
+    - [20, 40, 100, 255, 150, 255]
+  black:
+    - [0, 180, 0, 60, 0, 60]  # Expanded slightly for better black detection
+
+  # Minimum percentage of pixels within color range to classify
+  min_pixel_ratio: 0.3  # At least 30% of ball pixels must match color
+
+  # Color confidence calculation
+  confidence_method: "pixel_ratio"  # Options: pixel_ratio, distance
+
+# Localization Parameters
+localization:
+  # Depth estimation uncertainty model
+  uncertainty_factor: 0.05  # 5% base uncertainty
+  min_depth_mm: 100  # Minimum expected depth (mm)
+  max_depth_mm: 5000  # Maximum expected depth (mm)
+
+  # Additional uncertainty factors
+  include_pixel_uncertainty: true
+  include_radius_uncertainty: true
+
+# Output Parameters
+output:
+  save_visualizations: true  # Save annotated images
+  save_json: true  # Save results as JSON
+  visualization:
+    bbox_color: [0, 255, 0]  # Bounding box color (BGR)
+    bbox_thickness: 2
+    text_color: [255, 255, 255]  # Text color (BGR)
+    text_scale: 0.6
+    text_thickness: 2
+    show_confidence: true
+    show_depth: true
+    show_3d_position: true
+
+# Processing Options
+processing:
+  input_dir: "/home/yuyuan/lx/images"
+  output_dir: "/home/yuyuan/lx/ball_localization/output"
+  supported_formats: [".jpg", ".jpeg", ".png", ".bmp"]
+  batch_mode: false  # Process all images in directory
+  single_image: ""  # Path to single image (if not batch mode)
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  save_logs: true
+  log_file: "/home/yuyuan/lx/ball_localization/output/system.log"

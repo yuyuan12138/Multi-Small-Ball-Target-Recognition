@@ -1,0 +1,19 @@
+# Multi-Small-Ball Target Recognition and Spatial Localization System
+# Python Dependencies
+
+# Core numerical and image processing libraries
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# Configuration file parsing
+PyYAML>=6.0
+
+# Optional: for enhanced logging
+colorlog>=6.7.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0

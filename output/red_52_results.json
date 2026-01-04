@@ -1,0 +1,68 @@
+{
+  "image_name": "red_52",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "red",
+      "color_confidence": 0.9994623415027555,
+      "bbox": [
+        260,
+        111,
+        552,
+        403
+      ],
+      "center": [
+        406,
+        257
+      ],
+      "radius_pixels": 146,
+      "depth_mm": 90.714651157806,
+      "depth_uncertainty_mm": 5.467732398552691,
+      "position_3d": [
+        14.706692339602462,
+        2.914791013397191,
+        90.714651157806
+      ],
+      "position_3d_sigma": [
+        1.142942846844862,
+        0.43287347604279003,
+        5.467732398552691
+      ],
+      "detection_confidence": 0.08716026966403735
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

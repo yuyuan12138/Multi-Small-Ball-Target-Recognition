@@ -1,0 +1,12 @@
+2026-01-04 16:31:19,019 - root - ERROR - Error: Object of type int64 is not JSON serializable
+2026-01-04 16:32:33,793 - root - WARNING - No balls detected
+2026-01-04 16:32:34,337 - root - WARNING - Depth 88.9 mm outside reasonable range [100, 5000] mm
+2026-01-04 16:32:34,456 - root - WARNING - No balls detected
+2026-01-04 16:32:34,689 - root - WARNING - Depth 88.9 mm outside reasonable range [100, 5000] mm
+2026-01-04 16:32:34,822 - root - WARNING - Depth 88.9 mm outside reasonable range [100, 5000] mm
+2026-01-04 16:32:35,485 - root - WARNING - Depth 88.9 mm outside reasonable range [100, 5000] mm
+2026-01-04 16:32:35,504 - root - WARNING - Depth 88.9 mm outside reasonable range [100, 5000] mm
+2026-01-04 16:32:35,589 - root - WARNING - No balls detected
+2026-01-04 16:32:36,020 - root - WARNING - No balls detected
+2026-01-04 16:32:36,171 - root - WARNING - No balls detected
+2026-01-04 16:32:36,673 - root - WARNING - Depth 90.7 mm outside reasonable range [100, 5000] mm

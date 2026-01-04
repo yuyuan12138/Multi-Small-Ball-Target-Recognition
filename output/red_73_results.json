@@ -1,0 +1,97 @@
+{
+  "image_name": "red_73",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 2,
+  "detections": [
+    {
+      "id": 1,
+      "color": "red",
+      "color_confidence": 0.980934447452042,
+      "bbox": [
+        315,
+        274,
+        419,
+        378
+      ],
+      "center": [
+        367,
+        326
+      ],
+      "radius_pixels": 52,
+      "depth_mm": 254.69882825076303,
+      "depth_uncertainty_mm": 20.082022996694775,
+      "position_3d": [
+        22.566485428075158,
+        41.400583669926625,
+        254.69882825076303
+      ],
+      "position_3d_sigma": [
+        2.499487563576082,
+        3.9863799929048307,
+        20.082022996694775
+      ],
+      "detection_confidence": 0.1217981035773429
+    },
+    {
+      "id": 2,
+      "color": "red",
+      "color_confidence": 0.9951461432942914,
+      "bbox": [
+        460,
+        28,
+        570,
+        138
+      ],
+      "center": [
+        515,
+        83
+      ],
+      "radius_pixels": 55,
+      "depth_mm": 240.8061648916305,
+      "depth_uncertainty_mm": 18.607749105262354,
+      "position_3d": [
+        88.51998539291377,
+        -71.4575824696154,
+        240.8061648916305
+      ],
+      "position_3d_sigma": [
+        7.521103654013301,
+        6.204438037822135,
+        18.607749105262354
+      ],
+      "detection_confidence": 0.07975491732973937
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

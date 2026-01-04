@@ -1,0 +1,68 @@
+{
+  "image_name": "blue_35",
+  "image_shape": [
+    480,
+    640,
+    3
+  ],
+  "num_balls": 1,
+  "detections": [
+    {
+      "id": 1,
+      "color": "blue",
+      "color_confidence": 0.9931280560327739,
+      "bbox": [
+        325,
+        124,
+        495,
+        294
+      ],
+      "center": [
+        410,
+        209
+      ],
+      "radius_pixels": 85,
+      "depth_mm": 155.81575375340796,
+      "depth_uncertainty_mm": 10.540477459789363,
+      "position_3d": [
+        26.435832741775155,
+        -9.129649914626773,
+        155.81575375340796
+      ],
+      "position_3d_sigma": [
+        2.2289035448947683,
+        1.0593512187465413,
+        10.540477459789363
+      ],
+      "detection_confidence": 0.11519971882393444
+    }
+  ],
+  "calibration": {
+    "focal_length_mm": 3.04,
+    "horizontal_fov_deg": 62.2,
+    "vertical_fov_deg": 48.8,
+    "fx_pixels": 530.4700621609793,
+    "fy_pixels": 529.077063362195,
+    "cx_pixels": 320.0,
+    "cy_pixels": 240.0,
+    "image_width": 640,
+    "image_height": 480,
+    "intrinsic_matrix": [
+      [
+        530.4700621609793,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        529.077063362195,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}
